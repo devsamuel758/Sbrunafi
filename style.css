@@ -1,0 +1,159 @@
+/* Reset geral e base quente */
+body { 
+    background-color: #9fe5ec; /* Ciano vibrante */
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    color: #008291; /* Ciano escuro para o texto */
+    font-family: 'UnifrakturCook', cursive; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: flex-start; 
+    margin: 0; 
+    padding: 0; 
+    overflow-x: hidden; 
+    min-height: 100vh; 
+}
+
+/* Container principal */
+.music-container { 
+    max-width: 450px; 
+    width: 50%; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    margin: 2em auto; 
+    background: rgb(163, 212, 218); /* Fundo ciano translúcido */
+    backdrop-filter: blur(10px); 
+    border-radius: 20px; 
+    padding: 1.5em; 
+    box-shadow: 0 0 25px rgb(0, 184, 212); /* Sombra ciano */
+}
+
+/* Botões */
+button { 
+    background-color: transparent; 
+    color: #ffffff; 
+    border: none; 
+    cursor: pointer; 
+    transition: 0.3s; 
+}
+
+button:hover { 
+    color: #006064; /* Ciano bem escuro no hover */
+    transform: scale(1.1); 
+}
+
+/* Seção abaixo da capa */
+#Spoobrefi-below-cover { 
+    display: flex; 
+    flex-direction: row; 
+    justify-content: space-between; 
+    align-items: center; 
+    margin: 1em 0; 
+    width: 100%; 
+}
+
+/* Container dos botões */
+#button-container { 
+    display: flex; 
+    flex-direction: row; 
+    justify-content: space-around; 
+    align-items: center; 
+    width: 100%; 
+    margin-top: 1em; 
+}
+
+/* Tamanhos */
+.button { 
+    font-size: 1.5em; 
+}
+
+.button-navigate { 
+    font-size: 2em; 
+}
+
+.button-biggest { 
+    font-size: 3em; 
+}
+
+/* Capa */
+#cover { 
+    width: 100%; 
+    max-width: 400px; 
+    border-radius: 20px; 
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.5); 
+}
+
+/* Título */
+.playlist-title { 
+    display: flex; 
+    flex-direction: row; 
+    justify-content: center; 
+    margin: 1em 0 2em 0; 
+    font-size: 1em; 
+    color: #00b8d4; /* Ciano médio */
+}
+
+#song-name { 
+    font-size: 1.8em; 
+    font-family: 'Courier New', Courier, monospace; 
+    color: #004d40; /* Ciano petróleo */
+}
+
+.light-color { 
+    color: #00bcd4; /* Ciano claro */
+}
+
+/* Barra de progresso */
+#progress-bar { 
+    background-color: #00acc1; /* Fundo da barra em ciano */
+    height: 6px; 
+    width: 100%; 
+    border-radius: 15px; 
+    margin-bottom: 0.5em; 
+}
+
+#current-progress { 
+    --progress: 0%; 
+    background: linear-gradient(90deg, #84ffff, #00e5ff); /* Gradiente de cianos */
+    height: inherit; 
+    width: var(--progress); 
+    border-radius: inherit; 
+}
+
+/* Container progresso */
+#progress-container { 
+    cursor: pointer; 
+    width: 100%; 
+}
+
+/* Botão ativo */
+.button-active { 
+    color: #077b88; 
+    text-shadow: 0 0 10px rgba(0, 255, 255, 0.7); 
+}
+
+/* Tempo */
+#time-box { 
+    color: #0097a7; 
+    display: flex; 
+    flex-direction: row; 
+    justify-content: space-between; 
+    font-size: smaller; 
+    width: 100%; 
+}
+
+/* Responsivo permanece igual */
+@media (max-width: 768px) {
+    #song-name { font-size: 1.5em; }
+    .button-biggest { font-size: 2.5em; }
+    .button-navigate { font-size: 1.8em; }
+}
+
+@media (max-width: 480px) {
+    #song-name { font-size: 1.2em; }
+    .button-biggest { font-size: 2em; }
+    .button-navigate { font-size: 1.5em; }
+}
